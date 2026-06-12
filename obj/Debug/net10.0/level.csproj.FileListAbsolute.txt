@@ -1,0 +1,15 @@
+C:\Users\Trevor\Desktop\all folders\Pataspace accedemy\pataspace accedemy 2\Boss battle\level\bin\Debug\net10.0\level.exe
+C:\Users\Trevor\Desktop\all folders\Pataspace accedemy\pataspace accedemy 2\Boss battle\level\bin\Debug\net10.0\level.deps.json
+C:\Users\Trevor\Desktop\all folders\Pataspace accedemy\pataspace accedemy 2\Boss battle\level\bin\Debug\net10.0\level.runtimeconfig.json
+C:\Users\Trevor\Desktop\all folders\Pataspace accedemy\pataspace accedemy 2\Boss battle\level\bin\Debug\net10.0\level.dll
+C:\Users\Trevor\Desktop\all folders\Pataspace accedemy\pataspace accedemy 2\Boss battle\level\bin\Debug\net10.0\level.pdb
+C:\Users\Trevor\Desktop\all folders\Pataspace accedemy\pataspace accedemy 2\Boss battle\level\obj\Debug\net10.0\level.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Trevor\Desktop\all folders\Pataspace accedemy\pataspace accedemy 2\Boss battle\level\obj\Debug\net10.0\level.AssemblyInfoInputs.cache
+C:\Users\Trevor\Desktop\all folders\Pataspace accedemy\pataspace accedemy 2\Boss battle\level\obj\Debug\net10.0\level.AssemblyInfo.cs
+C:\Users\Trevor\Desktop\all folders\Pataspace accedemy\pataspace accedemy 2\Boss battle\level\obj\Debug\net10.0\level.csproj.CoreCompileInputs.cache
+C:\Users\Trevor\Desktop\all folders\Pataspace accedemy\pataspace accedemy 2\Boss battle\level\obj\Debug\net10.0\level.sourcelink.json
+C:\Users\Trevor\Desktop\all folders\Pataspace accedemy\pataspace accedemy 2\Boss battle\level\obj\Debug\net10.0\level.dll
+C:\Users\Trevor\Desktop\all folders\Pataspace accedemy\pataspace accedemy 2\Boss battle\level\obj\Debug\net10.0\refint\level.dll
+C:\Users\Trevor\Desktop\all folders\Pataspace accedemy\pataspace accedemy 2\Boss battle\level\obj\Debug\net10.0\level.pdb
+C:\Users\Trevor\Desktop\all folders\Pataspace accedemy\pataspace accedemy 2\Boss battle\level\obj\Debug\net10.0\level.genruntimeconfig.cache
+C:\Users\Trevor\Desktop\all folders\Pataspace accedemy\pataspace accedemy 2\Boss battle\level\obj\Debug\net10.0\ref\level.dll
